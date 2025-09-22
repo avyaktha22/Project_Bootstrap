@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blinkit Clone - Bootstrap</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="border-top border-bottom py-3">
+    <div class="container-fluid d-flex align-items-center justify-content-between">
+      <!-- Logo & Address -->
+      <div class="d-flex align-items-center">
+        <div class="pe-3 border-end">
+          <a href="#"><img src="data:image/png;base64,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" width="120" alt="Blinkit"></a>
+        </div>
+        <div class="ps-3">
+          <h6 class="mb-1">Delivery in 8 minutes</h6>
+          <p class="mb-0 small text-muted">1-46, Red Hills, Malakpet, Hyderabad</p>
+        </div>
+      </div>
+
+      <!-- Search -->
+      <form class="d-flex flex-grow-1 mx-4 bg-light rounded-3 border px-2">
+        <button class="btn btn-link text-muted"><i class="fa fa-search"></i></button>
+        <input class="form-control border-0 bg-transparent" type="text" placeholder="Search for products...">
+      </form>
+
+      <!-- Buttons -->
+      <div class="d-flex gap-3">
+        <button class="btn btn-outline-dark">Login</button>
+        <button class="btn btn-success"><i class="fa fa-shopping-cart me-2"></i>My Cart</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Banner -->
+  <section class="banner mt-3">
+    <div class="container">
+      <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,w=2700/layout-engine/2022-05/Group-33704.jpg" class="img-fluid rounded">
+    </div>
+  </section>
+
+  <!-- Order Banners -->
+  <section class="container my-4">
+    <div class="row g-3">
+      <div class="col-md-4"><img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,w=720/layout-engine/2023-07/pharmacy-WEB.jpg" class="img-fluid rounded"></div>
+      <div class="col-md-4"><img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,w=720/layout-engine/2023-07/Pet-Care_WEB.jpg" class="img-fluid rounded"></div>
+      <div class="col-md-4"><img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,w=720/layout-engine/2023-03/babycare-WEB.jpg" class="img-fluid rounded"></div>
+    </div>
+  </section>
+
+  <!-- Categories Section -->
+  <section class="container my-4">
+    <h4 class="mb-3">Shop By Categories</h4>
+    <div class="row g-3">
+      <!-- Category Loop -->
+      <div class="col-6 col-md-2" >
+        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,w=270/layout-engine/2022-12/paan-corner_web.png" class="img-fluid rounded">
+      </div>
+      <div class="col-6 col-md-2">
+        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,w=270/layout-engine/2022-11/Slice-2_10.png" class="img-fluid rounded">
+      </div>
+      <div class="col-6 col-md-2">
+        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,w=270/layout-engine/2022-11/Slice-3_9.png" class="img-fluid rounded">
+      </div>
+      <div class="col-6 col-md-2">
+        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,w=270/layout-engine/2022-11/Slice-4_9.png" class="img-fluid rounded">
+      </div>
+      <div class="col-6 col-md-2">
+        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,w=270/layout-engine/2022-11/Slice-5_4.png" class="img-fluid rounded">
+      </div>
+      <div class="col-6 col-md-2">
+        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,w=270/layout-engine/2022-11/Slice-6_5.png" class="img-fluid rounded">
+      </div>
+    </div>
+  </section>
+
+  <!-- Products Section -->
+  <section class="container my-5">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+      <h4>Dairy, Bread & Eggs</h4>
+      <a href="#" class="text-success fw-bold">see all</a>
+    </div>
+
+    <div class="row g-3">
+      <!-- Product Loop -->
+      <div class="col-6 col-md-3">
+        <div class="card shadow-sm h-100">
+          <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=contain,w=270/da/cms-assets/cms/product/62f53af6-6b73-4c65-9df1-40021dc711a4.png" class="card-img-top p-3">
+          <div class="card-body">
+            <span class="badge bg-light text-dark mb-2">⏱ 18 MINS</span>
+            <h6 class="card-title">Heritage Daily Health Milk</h6>
+            <p class="small text-muted">500 ml</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <span class="fw-bold">₹32</span>
+              <button class="btn btn-outline-success btn-sm">ADD</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-3">
+        <div class="card shadow-sm h-100">
+          <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=contain,w=270/da/cms-assets/cms/product/628c97e0-5ed4-425d-a667-1d3bfa6f0bde.png" class="card-img-top p-3">
+          <div class="card-body">
+            <span class="badge bg-light text-dark mb-2">⏱ 18 MINS</span>
+            <h6 class="card-title">Amul Gold Full Cream Milk</h6>
+            <p class="small text-muted">500 ml</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <span class="fw-bold">₹36</span>
+              <button class="btn btn-outline-success btn-sm">ADD</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-3">
+        <div class="card shadow-sm h-100">
+          <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/5734b087-3ad9-485f-bbe2-52079cd9e35d.png" class="card-img-top p-3">
+          <div class="card-body">
+            <span class="badge bg-light text-dark mb-2">⏱ 10 MINS</span>
+            <h6 class="card-title">Mother Dairy Toned Milk</h6>
+            <p class="small text-muted">500 ml</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <span class="fw-bold">₹30</span>
+              <button class="btn btn-outline-success btn-sm">ADD</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-3">
+        <div class="card shadow-sm h-100">
+          <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=270/da/cms-assets/cms/product/613787ac-f983-4cfb-b534-e219c8d47b39.png" class="card-img-top p-3">
+          <div class="card-body">
+            <span class="badge bg-light text-dark mb-2">⏱ 12 MINS</span>
+            <h6 class="card-title">Amul Butter</h6>
+            <p class="small text-muted">500 g</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <span class="fw-bold">₹260</span>
+              <button class="btn btn-outline-success btn-sm">ADD</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-light py-5 mt-5">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4">
+          <h5>Useful Links</h5>
+          <ul class="list-unstyled">
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Privacy</a></li>
+            <li><a href="#">Terms</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4">
+          <h5>Categories</h5>
+          <ul class="list-unstyled">
+            <li><a href="#">Vegetables & Fruits</a></li>
+            <li><a href="#">Bakery & Biscuits</a></li>
+            <li><a href="#">Baby Care</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="d-flex justify-content-between align-items-center mt-4 pt-3 border-top">
+        <p class="mb-0">© Blink Commerce Private Limited, 2016-2025</p>
+        <div>
+          <a href="#" class="text-dark mx-2"><i class="fab fa-facebook"></i></a>
+          <a href="#" class="text-dark mx-2"><i class="fab fa-x-twitter"></i></a>
+          <a href="#" class="text-dark mx-2"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

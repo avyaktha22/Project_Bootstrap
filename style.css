@@ -1,0 +1,12 @@
+body {
+  font-family: "Segoe UI", sans-serif;
+}
+
+.banner img {
+  border-radius: 10px;
+}
+
+.card img {
+  height: 150px;
+  object-fit: contain;
+}
